@@ -1,7 +1,7 @@
 # PwrSudo
 Implements Unix/sudo (Execute-Elevated) for powershell
 
-![Screenshoot](https://github.com/ocalvo/PwrSudo/raw/master/PwrSudo.gif)
+![Screenshoot](https://github.com/shoji-labs/PwrSudo/raw/main/PwrSudo.gif)
 
 ## Installation
 
