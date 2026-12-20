@@ -3,7 +3,6 @@
     ModuleVersion      = '2.0.1'
     Description        = 'Implements Unix/sudo (Execute-Elevated) for powershell'
     GUID               = '64ba391a-0ef7-4c31-8dee-dd35ac931df4'
-    HelpInfoURI        = 'https://github.com/shoji-labs/PwrSudo'
 
     ## Module Components
     RootModule         = @("PwrSudo.psm1")
